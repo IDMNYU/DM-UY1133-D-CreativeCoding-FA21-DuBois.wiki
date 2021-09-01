@@ -2,7 +2,7 @@
 
 **Creative Coding**
 
-**NYU Tandon School of Engineering: Integrated Digital Media**
+**NYU Tandon School of Engineering: Integrated Design & Media**
 
 **Fall, 2021 – DM-UY 1133, Section D**
 
